@@ -27,7 +27,7 @@ You can paste JSON, generate a tree, and switch between light and dark mode.
 
 1. Clone the project  
    ```bash
-   git clone https://github.com/piyushpk73523/json-tree-visualizer.git
+   git clone https://github.com/piyushpk73523/JSON-Tree-Visulizer
 
 
 2.Go to the folder
